@@ -1,0 +1,14 @@
+/build/
+/build-win/
+/ancientevil
+/ancientevil.exe
+/dist/
+*.o
+*.d
+*.ppm
+# game data never goes into the repository
+/gamedat/
+/levels/
+/wav/
+/cd/
+*.sav
